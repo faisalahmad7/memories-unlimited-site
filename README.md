@@ -1,3 +1,5 @@
+**Live site:** [memories-unlimited.vercel.app](https://memories-unlimited.vercel.app)
+
 <p align="center">
   <img src="public/brand/logo-white.webp" alt="Memories Unlimited Tours & Travels" width="380" />
 </p>
@@ -99,7 +101,6 @@ The site is a static Vite build, so it works on any static host. On Vercel or Ne
 The animation components in `src/rb/` come from React Bits, which is MIT with the Commons Clause. They may be used inside this website, but not sold or redistributed as components on their own. See [`src/rb/LICENSE-react-bits.md`](src/rb/LICENSE-react-bits.md) and [`CREDITS.md`](CREDITS.md).
 
 The Memories Unlimited name, logo and flyer images belong to Memories Unlimited Tours & Travels.
-
 
 ## Routes (session 3)
 Real URL paths, resolved in `src/main.jsx`: `/` (home), `/tours`, `/tours/{one-day-trips,educational,edutainment,camping,domestic,international}`, anything else shows a 404 page. Pages are code-split. On a static host, add a rewrite so every path serves `index.html` (Netlify: `/* /index.html 200`; Vercel: a rewrite to `/index.html`). Prices on these pages are hidden until `RATE_META.verifiedByOwner` is set to `true` in `src/rates.js`.
