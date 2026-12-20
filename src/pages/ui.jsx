@@ -4,6 +4,7 @@ import { CONFIG, fmtPhone, telHref, waLink } from '../site.config.js'
 import { loadDestination } from '../photos.js'
 import NavMenus from '../NavMenu.jsx'
 import TrustRibbon from '../TrustRibbon.jsx'
+import SyteCredit from '../SyteCredit.jsx'
 import { YEARS, FOUNDED } from '../trust.js'
 import './pages.css'
 
@@ -43,6 +44,7 @@ export function PageShell({ theme = 'blue', children }) {
           <div><strong>Explore</strong><p>{FOOT.map(([h, t]) => <a key={h} href={h}>{t}</a>)}</p></div>
           <div><strong>Talk to us</strong><p><a href={telHref(CONFIG.phones[0])}>{fmtPhone(CONFIG.phones[0])}</a><a href={waLink()} target="_blank" rel="noopener noreferrer">WhatsApp<span className="sr-only"> (opens in a new tab)</span></a></p></div>
         </div>
+        <div className="pg-wrap pg-foot-base"><SyteCredit site="memories" /></div>
       </footer>
     </div>
   )

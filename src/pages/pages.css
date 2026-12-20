@@ -26,6 +26,8 @@
 .pg-foot { background: #0f2a73; color: #dfe7ff; padding: 2.5rem 0; }
 .pg-foot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
 .pg-foot strong { color: #fff; display: block; margin-bottom: .4rem; }
+.pg-foot-base { margin-top: 1.5rem; padding-top: .5rem; border-top: 1px solid rgba(255, 255, 255, .15); }
+.pg-foot .syte-credit { min-height: 44px; }
 .pg-foot p { margin: 0; display: flex; flex-direction: column; gap: .15rem; }
 .pg-foot a { color: #dfe7ff; padding: .3rem 0; min-height: 32px; }
 

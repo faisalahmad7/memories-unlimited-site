@@ -16,6 +16,7 @@ import { TOURS, EXTRA, FLYERS } from './tours.js'
 import { loadPhotos, GALLERY } from './photos.js'
 import NavMenus from './NavMenu.jsx'
 import TrustRibbon from './TrustRibbon.jsx'
+import SyteCredit from './SyteCredit.jsx'
 import { GROUPS as TRIP_KINDS } from './groups.js'
 import { YEARS, FOUNDED, OWNER, EXPERIENCE } from './trust.js'
 
@@ -705,7 +706,7 @@ function Footer() {
             </ul>
           </div>
         </div>
-        <div className="fbar"><span>© {new Date().getFullYear()} {CONFIG.name} · <a href="/safety">Safety</a> · <a href="/faqs">FAQs</a> · <a href="/contact">Contact</a></span><button className="totop" onClick={() => go('#top')}><Ic n="up" />Back to top</button></div>
+        <div className="fbar"><span>© {new Date().getFullYear()} {CONFIG.name} · <a href="/safety">Safety</a> · <a href="/faqs">FAQs</a> · <a href="/contact">Contact</a></span><SyteCredit site="memories" /><button className="totop" onClick={() => go('#top')}><Ic n="up" />Back to top</button></div>
       </div>
       <div className="fmark" aria-hidden="true">Memories Unlimited</div>
     </footer>

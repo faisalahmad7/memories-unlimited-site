@@ -1,0 +1,18 @@
+/* Syte Ventures footer credit. Self-contained: every rule is scoped to .syte-credit and inherits the footer's text colour. */
+.syte-credit{--sc-violet:#7c3aed;--sc-accent:var(--sc-violet);--sc-accent:color-mix(in oklab,currentColor 38%,var(--sc-violet));position:relative;display:inline-flex;align-items:center;gap:1em;min-height:44px;padding:0 .25em;color:inherit;font:inherit;font-size:13px;line-height:1;letter-spacing:.01em;text-decoration:none!important;white-space:nowrap;-webkit-tap-highlight-color:transparent;isolation:isolate}
+.syte-credit *{box-sizing:border-box}
+.syte-credit__by{opacity:.62;transition:opacity .3s}
+.syte-credit__mark{position:relative;display:inline-flex;align-items:center;gap:.4em;padding:.15em .1em}
+.syte-credit__star{width:.95em;height:.95em;flex:none;fill:var(--sc-accent);transition:transform .7s cubic-bezier(.34,1.56,.64,1)}
+.syte-credit__word{position:relative;top:.17em;height:1.2em;width:auto;flex:none;overflow:visible}
+.syte-credit__word .s{fill:currentColor}.syte-credit__word .v{fill:var(--sc-accent)}
+.syte-credit__orbit{position:absolute;left:-.75em;top:50%;width:11.6em;height:2.6em;margin-top:-1.3em;overflow:visible;pointer-events:none;z-index:-1}
+.syte-credit__orbit ellipse{fill:none;stroke:var(--sc-accent);stroke-width:.9;stroke-dasharray:100;stroke-dashoffset:78;opacity:.45;transition:stroke-dashoffset .9s cubic-bezier(.65,0,.35,1),opacity .4s}
+.syte-credit__arrow{margin-left:.55em;width:.8em;height:.8em;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;opacity:0;transform:translate(-4px,4px);transition:opacity .3s,transform .4s cubic-bezier(.22,1,.36,1)}
+.syte-credit:hover .syte-credit__by,.syte-credit:focus-visible .syte-credit__by{opacity:.9}
+.syte-credit:hover .syte-credit__star,.syte-credit:focus-visible .syte-credit__star{transform:rotate(90deg) scale(1.2)}
+.syte-credit:hover .syte-credit__orbit ellipse,.syte-credit:focus-visible .syte-credit__orbit ellipse{stroke-dashoffset:0;opacity:.9}
+.syte-credit:hover .syte-credit__arrow,.syte-credit:focus-visible .syte-credit__arrow{opacity:1;transform:none}
+.syte-credit:focus-visible{outline:2px solid var(--sc-accent);outline-offset:4px;border-radius:6px}
+@media (hover:none){.syte-credit__arrow{opacity:.7;transform:none}}
+@media (prefers-reduced-motion:reduce){.syte-credit *{transition:none!important}.syte-credit:hover .syte-credit__star{transform:none}}

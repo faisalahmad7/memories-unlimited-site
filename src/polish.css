@@ -34,3 +34,7 @@
   .hx-name { font-size: 1.1rem; }
   .hx-ticket { padding-top: .7rem; }
 }
+
+/* Syte Ventures credit: sits just before Back to top in the footer bar */
+.fbar .syte-credit { margin-left: auto; }
+@media (max-width: 700px) { .fbar .syte-credit { margin-left: -.25em; margin-right: auto; } }
